@@ -1,19 +1,45 @@
-## 📂 Pitchfork Layout – Overview
+# 🌌 **Algion**
 
-The goal is to provide a consistent template across projects, so that anyone familiar with the layout can quickly understand where things live.
+**Algion** is a next-generation **Data Structures & Algorithms visualizer** built in **C++ and ImGui**, designed to bring clarity to complexity.
+It transforms abstract concepts into **interactive, real-time visualizations** that learners and professionals can explore, step through, and truly understand.
 
-## Core Principles
+---
 
-#### Predictability 
-  – all projects look and feel the same.
+## ✨ Features
 
-#### Scalability 
-  – supports both small and large projects.
+* ⚡ **Interactive Visuals** – Watch arrays, trees, graphs, and algorithms unfold step-by-step.
+* 🎨 **Modern UI** – Powered by ImGui with sleek, responsive rendering.
+* 🧠 **Learning by Doing** – Control execution speed, pause, rewind, and inspect every step.
+* 🌐 **Universal DSA Toolkit** – From sorting and searching to trees, heaps, and graph algorithms.
+* 🚀 **Built for Growth** – Modular architecture makes it easy to extend with new structures or algorithms.
 
-#### Modularity 
-  – encourages clean separation of concerns.
+---
 
-#### Compatibility 
-  – works across languages, tooling, and ecosystems.
+## 🔮 Vision
 
-[The Pitchfork Layout](https://joholl.github.io/pitchfork-website)
+In the same way a telescope reveals the stars, **Algion** reveals the hidden beauty of algorithms.
+It’s not just a tool — it’s a **learning companion** for students, educators, and developers who want to see **how data moves, transforms, and connects**.
+
+---
+
+## 🛠 Tech Stack
+
+* **C++17** – core engine
+* **ImGui** – immediate-mode graphical UI
+* **OpenGL/GLFW** – rendering backend
+* **CMake** – build system
+
+---
+
+👉 Perfect for:
+
+* Students mastering DSA
+* Educators explaining complex concepts
+* Developers refreshing fundamentals with a modern twist
+
+---
+
+⚡ Futuristic. Interactive. Intuitive.
+That’s **Algion**.
+
+---
